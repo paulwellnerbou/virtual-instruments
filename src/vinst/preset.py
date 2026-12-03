@@ -16,7 +16,7 @@ from vinst.review import Hit, Manifest, lane_of, loudness
 from vinst.spec import (CONTROLS, FX_TAG, LOW_TAG, NOTES_TAG, RELEASE_TAG, SUSTAINED_TYPES, Instrument, Signal,
                         file_token)
 
-MIN_VERSION = "1.13.0"
+MIN_VERSION = "1.43.0"  # controlStyles: older players draw the plain built-in knobs
 UI_W, UI_H = 812, 375
 # DecentSampler draws its keyboard over the lower part of the UI; only about the top 215 px
 # stay visible, which is why the official presets keep their controls above y=200.
